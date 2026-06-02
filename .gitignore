@@ -1,0 +1,16 @@
+# Secret files (CRITICAL)
+.env
+.secrets
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local Django database (SQLite)
+db.sqlite3
+
+# Virtual environments
+venv/
+.venv/
+env/
